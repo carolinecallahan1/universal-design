@@ -99,11 +99,11 @@ header {
     text-decoration: underline;
 }
 
-.hero h1 {
+.hero h2 {
     max-width: 750px;
 }
 
-.hero h1 span {
+.hero h2 span {
     color: #2445B8;
 }
 
